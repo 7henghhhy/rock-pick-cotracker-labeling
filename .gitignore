@@ -1,0 +1,22 @@
+# Local environments and Python caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+
+# Private datasets, weights, and generated outputs
+/data/
+/weights/
+/runs/
+*.pt
+*.onnx
+*.engine
+*.zip
+*.cache
+.training_runtime/
+
+# Local settings
+.env
+.env.*
+.DS_Store

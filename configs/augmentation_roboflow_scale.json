@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "multiplier": 3,
+  "seed": 42,
+  "max_attempts_per_variant": 20,
+  "rotation_degrees": [-180, 180],
+  "scale_range": [0.8, 1.2],
+  "translate_fraction": [0, 0],
+  "horizontal_flip_probability": 0,
+  "vertical_flip_probability": 0,
+  "brightness_fraction": [-0.15, 0.15],
+  "blur_kernel_max": 1,
+  "noise_fraction_max": 0
+}

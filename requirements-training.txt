@@ -1,0 +1,5 @@
+# Install CUDA-capable torch + torchvision for the target machine FIRST.
+-r requirements-augmentation.txt
+PyYAML>=6,<7
+# Adapter and real DataLoader verification tested against this version.
+ultralytics==8.4.210
